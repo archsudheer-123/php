@@ -1,0 +1,14 @@
+Write a PHP program to calculate the income tax based on the annual income entered by the user. Use the following tax slabs:
+Income up to ₹2,50,000 – No tax.
+Income from ₹2,50,001 to ₹5,00,000 – 5% tax.
+Income from ₹5,00,001 to ₹10,00,000 – 20% tax.
+Income above ₹10,00,000 – 30% tax.
+The program should accept the annual income from the user, calculate the applicable income tax and display the income and tax amount. Display the annual income and the calculated tax
+1. Write a PHP program to calculate electricity bills based on units consumed.
+2. Write a PHP program to calculate student total marks, average and grade.
+3. Write a PHP program to calculate shopping discounts.
+4. Write a PHP program to calculate the final amount after adding GST.
+5. Write a PHP program to calculate an employee's salary with allowances and deductions.
+6. Write a PHP program to calculate the average of three numbers.
+7. Write a PHP program to convert Celsius into Fahrenheit.
+8. Write a PHP program to find the factorial of a number.
